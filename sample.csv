@@ -1,0 +1,6 @@
+source_url,expected_final_url,http_status,final_url,redirect_count
+https://old.example/product-a,https://new.example/catalog/product-a,200,https://new.example/catalog/product-a,1
+https://old.example/deleted-page,https://new.example/deleted-page,404,https://new.example/deleted-page,1
+https://old.example/services,https://new.example/services,200,https://new.example/,1
+https://old.example/blog/post,https://new.example/blog/post,200,https://new.example/blog/post,2
+https://old.example/about,https://new.example/about,200,https://new.example/about,0
